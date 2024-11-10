@@ -1,1 +1,0 @@
-See on meie wiki ning lisame siia ühe lause, et tingimus oleks täidetud
