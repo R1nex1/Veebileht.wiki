@@ -1,7 +1,7 @@
-Meie veebilehe projekti wiki.
+Veebileht on Balti riikide reisigiid.
 
-Kaspar tegeles pealehega ja js-iga, sest on olemas varasem kogemus.\
-Sander tegeles Läti ja Leedu alalehega.\
-Märten tegeles Eesti alalehega ning riikide alalehe css-iga.\
+Kaspar Šanin tegeles pealehega ja js-iga, sest on olemas varasem kogemus.\
+Sander Zirel tegeles Läti ja Leedu alalehega, aitas kaasa riikide alalehe css-i täiustamisele.\
+Märten Ühtegi tegeles Eesti alalehega ning riikide alalehe css-iga.\
 
 Kõik koos tegelesime algse dokumentatsiooniga.
